@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1778596790047,
+      "tag": "0000_late_the_order",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1778597254137,
+      "tag": "0001_young_bushwacker",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1778604054336,
+      "tag": "0002_tense_goblin_queen",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "query": "SELECT COLUMN_NAME FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_NAME = 'donors' ORDER BY ORDINAL_POSITION;",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway06.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2ijiuiHZo8stZio.root --database ixyarLah7LyARgrBpVsdAK --execute SELECT COLUMN_NAME FROM INFORMATION_SCHEMA.COLUMNS WHERE TABLE_NAME = 'donors' ORDER BY ORDINAL_POSITION;",
+  "rows": [
+    {
+      "COLUMN_NAME": "id"
+    },
+    {
+      "COLUMN_NAME": "userId"
+    },
+    {
+      "COLUMN_NAME": "bloodGroup"
+    },
+    {
+      "COLUMN_NAME": "isAvailable"
+    },
+    {
+      "COLUMN_NAME": "lastDonationDate"
+    },
+    {
+      "COLUMN_NAME": "latitude"
+    },
+    {
+      "COLUMN_NAME": "longitude"
+    },
+    {
+      "COLUMN_NAME": "medicalEligibility"
+    },
+    {
+      "COLUMN_NAME": "totalDonations"
+    },
+    {
+      "COLUMN_NAME": "createdAt"
+    },
+    {
+      "COLUMN_NAME": "updatedAt"
+    },
+    {
+      "COLUMN_NAME": "city"
+    },
+    {
+      "COLUMN_NAME": "address"
+    },
+    {
+      "COLUMN_NAME": "age"
+    },
+    {
+      "COLUMN_NAME": "weight"
+    },
+    {
+      "COLUMN_NAME": "height"
+    },
+    {
+      "COLUMN_NAME": "gender"
+    },
+    {
+      "COLUMN_NAME": "hemoglobinLevel"
+    },
+    {
+      "COLUMN_NAME": "bloodPressureSystolic"
+    },
+    {
+      "COLUMN_NAME": "bloodPressureDiastolic"
+    },
+    {
+      "COLUMN_NAME": "hasDiabetes"
+    },
+    {
+      "COLUMN_NAME": "hasHeartDisease"
+    },
+    {
+      "COLUMN_NAME": "hasHIV"
+    },
+    {
+      "COLUMN_NAME": "hasHepatitis"
+    },
+    {
+      "COLUMN_NAME": "hasMalaria"
+    },
+    {
+      "COLUMN_NAME": "recentSurgery"
+    },
+    {
+      "COLUMN_NAME": "recentTattoo"
+    },
+    {
+      "COLUMN_NAME": "currentMedications"
+    },
+    {
+      "COLUMN_NAME": "smokingStatus"
+    },
+    {
+      "COLUMN_NAME": "alcoholUse"
+    },
+    {
+      "COLUMN_NAME": "pregnancyStatus"
+    },
+    {
+      "COLUMN_NAME": "donorEligibilityStatus"
+    },
+    {
+      "COLUMN_NAME": "doctorVerdict"
+    },
+    {
+      "COLUMN_NAME": "doctorVerdictAt"
+    },
+    {
+      "COLUMN_NAME": "doctorId"
+    }
+  ],
+  "messages": [],
+  "stdout": "COLUMN_NAME\nid\nuserId\nbloodGroup\nisAvailable\nlastDonationDate\nlatitude\nlongitude\nmedicalEligibility\ntotalDonations\ncreatedAt\nupdatedAt\ncity\naddress\nage\nweight\nheight\ngender\nhemoglobinLevel\nbloodPressureSystolic\nbloodPressureDiastolic\nhasDiabetes\nhasHeartDisease\nhasHIV\nhasHepatitis\nhasMalaria\nrecentSurgery\nrecentTattoo\ncurrentMedications\nsmokingStatus\nalcoholUse\npregnancyStatus\ndonorEligibilityStatus\ndoctorVerdict\ndoctorVerdictAt\ndoctorId\n",
+  "stderr": "",
+  "execution_time_ms": 557
+}

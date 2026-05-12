@@ -1,0 +1,18 @@
+{
+  "query": "SHOW COLUMNS FROM donors LIKE 'city';",
+  "command": "mysql --batch --raw --column-names --default-character-set=utf8mb4 --host gateway06.us-east-1.prod.aws.tidbcloud.com --port 4000 --user 2ijiuiHZo8stZio.root --database ixyarLah7LyARgrBpVsdAK --execute SHOW COLUMNS FROM donors LIKE 'city';",
+  "rows": [
+    {
+      "Field": "city",
+      "Type": "varchar(100)",
+      "Null": "YES",
+      "Key": "",
+      "Default": "NULL",
+      "Extra": ""
+    }
+  ],
+  "messages": [],
+  "stdout": "Field\tType\tNull\tKey\tDefault\tExtra\ncity\tvarchar(100)\tYES\t\tNULL\t\n",
+  "stderr": "",
+  "execution_time_ms": 721
+}
